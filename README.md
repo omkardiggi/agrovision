@@ -145,6 +145,18 @@ flowchart TD
 
 **Summary of the gap.** Earlier work reaches very high accuracy in the lab but stops at a disease name. Farmers also need to know how bad it is, whether the weather will spread it, which sprays are legal and at what dose, and whether spraying pays. AgroVision joins field-trained detection, classification and segmentation with published weather rules, the Central Insecticides Board list of approved uses, mandi prices and farm alerts, in English, Hindi and Kannada.
 
+## Datasets on Hugging Face
+
+The three leaf datasets behind the models can be found on Hugging Face:
+
+| Dataset | On Hugging Face | What it holds | Used for |
+|---|---|---|---|
+| PlantVillage | [mohanty/PlantVillage](https://huggingface.co/datasets/mohanty/PlantVillage) | About 54,000 single-leaf photos on plain backgrounds, 14 crops, 38 classes | Disease classifier, always together with field photos |
+| PlantDoc | [agyaatcoder/PlantDoc](https://huggingface.co/datasets/agyaatcoder/PlantDoc) | About 2,600 field photos of 13 crops with boxes around leaves | Leaf detector and the field photos for the classifier |
+| PlantSeg | [Voxel51/PlantSeg-Test](https://huggingface.co/datasets/Voxel51/PlantSeg-Test) | Field photos with lesion masks, 115 diseases on 34 crops (test part; the full set is linked from the [PlantSeg paper](https://arxiv.org/abs/2409.04038)) | Lesion segmentation that measures severity |
+
+All three are mapped to one shared list of disease names in `taxonomy/`.
+
 ## Licences to check before commercial use
 
 - **Ultralytics YOLO11** is AGPL-3.0. A closed-source product needs their enterprise licence or another detector.
