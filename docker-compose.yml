@@ -1,0 +1,40 @@
+# docker compose up --build
+# Needs DB_PASSWORD in a file named .env next to this one, and backend/.env (see docs/DEPLOYMENT.md).
+x-database: &database
+  DATABASE_URL: postgresql://postgres:${DB_PASSWORD:?Set DB_PASSWORD in .env}@db:5432/agrovision
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment: { POSTGRES_DB: agrovision, POSTGRES_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}" }
+    volumes: ["database:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "postgres"], interval: 5s, retries: 20 }
+    restart: unless-stopped
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    image: agrovision-backend
+    depends_on: { db: { condition: service_healthy } }
+    env_file: backend/.env
+    environment: { <<: *database, RUN_WORKER: "false", MODELS_DIR: /srv/models, STORAGE_DIR: /srv/storage }
+    volumes: ["./models:/srv/models:ro", "uploads:/srv/storage"]
+    ports: ["8000:8000"]
+    extra_hosts: ["host.docker.internal:host-gateway"]  # Ollama for the chat helper runs on the host
+    restart: unless-stopped
+  worker:
+    image: agrovision-backend
+    depends_on: [api]
+    command: ["python", "-m", "app.worker"]
+    env_file: backend/.env
+    environment: { <<: *database, MODELS_DIR: /srv/models, STORAGE_DIR: /srv/storage }
+    volumes: ["./models:/srv/models:ro", "uploads:/srv/storage"]
+    healthcheck: { disable: true }
+    restart: unless-stopped
+  web:
+    build:
+      context: frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports: ["3000:3000"]
+    restart: unless-stopped
+volumes:
+  database:
+  uploads:

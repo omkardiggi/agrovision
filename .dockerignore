@@ -1,0 +1,14 @@
+**/.git
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+**/.env
+**/.env.*
+!**/.env.example
+*.zip
+data
+storage
+models
+notebooks
+docs

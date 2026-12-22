@@ -1,0 +1,745 @@
+{
+ "version": "1.0.0",
+ "classes": {
+  "apple__black_rot": {
+   "crop": "apple",
+   "disease": "black_rot",
+   "display_name": "Black rot",
+   "agent": "Diplodia seriata",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "apple__cedar_rust": {
+   "crop": "apple",
+   "disease": "cedar_rust",
+   "display_name": "Cedar apple rust",
+   "agent": "Gymnosporangium juniperi-virginianae",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "apple__healthy": {
+   "crop": "apple",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "apple__mosaic": {
+   "crop": "apple",
+   "disease": "mosaic",
+   "display_name": "Apple mosaic",
+   "agent": "Apple mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "apple__scab": {
+   "crop": "apple",
+   "disease": "scab",
+   "display_name": "Apple scab",
+   "agent": "Venturia inaequalis",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "banana__panama_disease": {
+   "crop": "banana",
+   "disease": "panama_disease",
+   "display_name": "Panama disease (Fusarium wilt)",
+   "agent": "Fusarium oxysporum f. sp. cubense",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "basil__downy_mildew": {
+   "crop": "basil",
+   "disease": "downy_mildew",
+   "display_name": "Downy mildew",
+   "agent": "Peronospora belbahrii",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "bean__halo_blight": {
+   "crop": "bean",
+   "disease": "halo_blight",
+   "display_name": "Halo blight",
+   "agent": "Pseudomonas savastanoi pv. phaseolicola",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "bean__mosaic": {
+   "crop": "bean",
+   "disease": "mosaic",
+   "display_name": "Bean mosaic",
+   "agent": "Bean common mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "bean__rust": {
+   "crop": "bean",
+   "disease": "rust",
+   "display_name": "Bean rust",
+   "agent": "Uromyces appendiculatus",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "bell_pepper__bacterial_spot": {
+   "crop": "bell_pepper",
+   "disease": "bacterial_spot",
+   "display_name": "Bacterial spot",
+   "agent": "Xanthomonas spp.",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "bell_pepper__healthy": {
+   "crop": "bell_pepper",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "blueberry__healthy": {
+   "crop": "blueberry",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "blueberry__mummy_berry": {
+   "crop": "blueberry",
+   "disease": "mummy_berry",
+   "display_name": "Mummy berry",
+   "agent": "Monilinia vaccinii-corymbosi",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "blueberry__rust": {
+   "crop": "blueberry",
+   "disease": "rust",
+   "display_name": "Blueberry rust",
+   "agent": "Thekopsora minima",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "broccoli__alternaria_leaf_spot": {
+   "crop": "broccoli",
+   "disease": "alternaria_leaf_spot",
+   "display_name": "Alternaria leaf spot",
+   "agent": "Alternaria brassicicola",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "broccoli__downy_mildew": {
+   "crop": "broccoli",
+   "disease": "downy_mildew",
+   "display_name": "Downy mildew",
+   "agent": "Hyaloperonospora brassicae",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "cabbage__alternaria_leaf_spot": {
+   "crop": "cabbage",
+   "disease": "alternaria_leaf_spot",
+   "display_name": "Alternaria leaf spot",
+   "agent": "Alternaria brassicicola",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "carrot__cavity_spot": {
+   "crop": "carrot",
+   "disease": "cavity_spot",
+   "display_name": "Cavity spot",
+   "agent": "Pythium violae",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "cauliflower__alternaria_leaf_spot": {
+   "crop": "cauliflower",
+   "disease": "alternaria_leaf_spot",
+   "display_name": "Alternaria leaf spot",
+   "agent": "Alternaria brassicicola",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "celery__anthracnose": {
+   "crop": "celery",
+   "disease": "anthracnose",
+   "display_name": "Anthracnose (leaf curl)",
+   "agent": "Colletotrichum acutatum species complex",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "celery__early_blight": {
+   "crop": "celery",
+   "disease": "early_blight",
+   "display_name": "Early blight",
+   "agent": "Cercospora apii",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "cherry__healthy": {
+   "crop": "cherry",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "cherry__leaf_spot": {
+   "crop": "cherry",
+   "disease": "leaf_spot",
+   "display_name": "Cherry leaf spot",
+   "agent": "Blumeriella jaapii",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "cherry__powdery_mildew": {
+   "crop": "cherry",
+   "disease": "powdery_mildew",
+   "display_name": "Powdery mildew",
+   "agent": "Podosphaera clandestina",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "citrus__canker": {
+   "crop": "citrus",
+   "disease": "canker",
+   "display_name": "Citrus canker",
+   "agent": "Xanthomonas citri subsp. citri",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "citrus__greening": {
+   "crop": "citrus",
+   "disease": "greening",
+   "display_name": "Citrus greening (HLB)",
+   "agent": "Candidatus Liberibacter asiaticus",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "coffee__leaf_rust": {
+   "crop": "coffee",
+   "disease": "leaf_rust",
+   "display_name": "Coffee leaf rust",
+   "agent": "Hemileia vastatrix",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "corn__common_rust": {
+   "crop": "corn",
+   "disease": "common_rust",
+   "display_name": "Common rust",
+   "agent": "Puccinia sorghi",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "corn__gray_leaf_spot": {
+   "crop": "corn",
+   "disease": "gray_leaf_spot",
+   "display_name": "Gray leaf spot",
+   "agent": "Cercospora zeae-maydis",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "corn__northern_leaf_blight": {
+   "crop": "corn",
+   "disease": "northern_leaf_blight",
+   "display_name": "Northern corn leaf blight",
+   "agent": "Exserohilum turcicum",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "corn__smut": {
+   "crop": "corn",
+   "disease": "smut",
+   "display_name": "Common smut",
+   "agent": "Ustilago maydis",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "cucumber__angular_leaf_spot": {
+   "crop": "cucumber",
+   "disease": "angular_leaf_spot",
+   "display_name": "Angular leaf spot",
+   "agent": "Pseudomonas syringae pv. lachrymans",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "cucumber__bacterial_wilt": {
+   "crop": "cucumber",
+   "disease": "bacterial_wilt",
+   "display_name": "Bacterial wilt",
+   "agent": "Erwinia tracheiphila",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "cucumber__powdery_mildew": {
+   "crop": "cucumber",
+   "disease": "powdery_mildew",
+   "display_name": "Powdery mildew",
+   "agent": "Podosphaera xanthii",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "eggplant__cercospora_leaf_spot": {
+   "crop": "eggplant",
+   "disease": "cercospora_leaf_spot",
+   "display_name": "Cercospora leaf spot",
+   "agent": "Cercospora melongenae",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "eggplant__phomopsis_blight": {
+   "crop": "eggplant",
+   "disease": "phomopsis_blight",
+   "display_name": "Phomopsis blight",
+   "agent": "Diaporthe vexans",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "garlic__leaf_blight": {
+   "crop": "garlic",
+   "disease": "leaf_blight",
+   "display_name": "Leaf blight",
+   "agent": "Stemphylium vesicarium",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "garlic__rust": {
+   "crop": "garlic",
+   "disease": "rust",
+   "display_name": "Garlic rust",
+   "agent": "Puccinia allii",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "ginger__leaf_spot": {
+   "crop": "ginger",
+   "disease": "leaf_spot",
+   "display_name": "Leaf spot",
+   "agent": "Phyllosticta zingiberi",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "ginger__sheath_blight": {
+   "crop": "ginger",
+   "disease": "sheath_blight",
+   "display_name": "Sheath blight",
+   "agent": "Rhizoctonia solani",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "grape__black_rot": {
+   "crop": "grape",
+   "disease": "black_rot",
+   "display_name": "Black rot",
+   "agent": "Phyllosticta ampelicida",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "grape__downy_mildew": {
+   "crop": "grape",
+   "disease": "downy_mildew",
+   "display_name": "Downy mildew",
+   "agent": "Plasmopara viticola",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "grape__healthy": {
+   "crop": "grape",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "grape__leaf_spot": {
+   "crop": "grape",
+   "disease": "leaf_spot",
+   "display_name": "Leaf spot (agent not specified by dataset)",
+   "agent": null,
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "grape__leafroll": {
+   "crop": "grape",
+   "disease": "leafroll",
+   "display_name": "Grapevine leafroll",
+   "agent": "Grapevine leafroll-associated viruses",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "lettuce__downy_mildew": {
+   "crop": "lettuce",
+   "disease": "downy_mildew",
+   "display_name": "Downy mildew",
+   "agent": "Bremia lactucae",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "lettuce__mosaic": {
+   "crop": "lettuce",
+   "disease": "mosaic",
+   "display_name": "Lettuce mosaic",
+   "agent": "Lettuce mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "maple__tar_spot": {
+   "crop": "maple",
+   "disease": "tar_spot",
+   "display_name": "Tar spot",
+   "agent": "Rhytisma acerinum",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "peach__healthy": {
+   "crop": "peach",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "peach__leaf_curl": {
+   "crop": "peach",
+   "disease": "leaf_curl",
+   "display_name": "Peach leaf curl",
+   "agent": "Taphrina deformans",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "plum__pocket_disease": {
+   "crop": "plum",
+   "disease": "pocket_disease",
+   "display_name": "Plum pocket",
+   "agent": "Taphrina communis",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "potato__early_blight": {
+   "crop": "potato",
+   "disease": "early_blight",
+   "display_name": "Early blight",
+   "agent": "Alternaria solani",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "potato__healthy": {
+   "crop": "potato",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "potato__late_blight": {
+   "crop": "potato",
+   "disease": "late_blight",
+   "display_name": "Late blight",
+   "agent": "Phytophthora infestans",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "raspberry__healthy": {
+   "crop": "raspberry",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "rice__blast": {
+   "crop": "rice",
+   "disease": "blast",
+   "display_name": "Rice blast",
+   "agent": "Magnaporthe oryzae",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "rice__sheath_blight": {
+   "crop": "rice",
+   "disease": "sheath_blight",
+   "display_name": "Sheath blight",
+   "agent": "Rhizoctonia solani",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "soybean__healthy": {
+   "crop": "soybean",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "squash__powdery_mildew": {
+   "crop": "squash",
+   "disease": "powdery_mildew",
+   "display_name": "Powdery mildew",
+   "agent": "Podosphaera xanthii",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "strawberry__anthracnose": {
+   "crop": "strawberry",
+   "disease": "anthracnose",
+   "display_name": "Anthracnose",
+   "agent": "Colletotrichum acutatum species complex",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "strawberry__healthy": {
+   "crop": "strawberry",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "strawberry__leaf_scorch": {
+   "crop": "strawberry",
+   "disease": "leaf_scorch",
+   "display_name": "Leaf scorch",
+   "agent": "Diplocarpon earlianum",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "tobacco__mosaic": {
+   "crop": "tobacco",
+   "disease": "mosaic",
+   "display_name": "Tobacco mosaic",
+   "agent": "Tobacco mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "tomato__bacterial_spot": {
+   "crop": "tomato",
+   "disease": "bacterial_spot",
+   "display_name": "Bacterial spot",
+   "agent": "Xanthomonas spp.",
+   "agent_type": "bacterium",
+   "healthy": false
+  },
+  "tomato__early_blight": {
+   "crop": "tomato",
+   "disease": "early_blight",
+   "display_name": "Early blight",
+   "agent": "Alternaria solani",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "tomato__healthy": {
+   "crop": "tomato",
+   "disease": "healthy",
+   "display_name": "Healthy",
+   "agent": null,
+   "agent_type": null,
+   "healthy": true
+  },
+  "tomato__late_blight": {
+   "crop": "tomato",
+   "disease": "late_blight",
+   "display_name": "Late blight",
+   "agent": "Phytophthora infestans",
+   "agent_type": "oomycete",
+   "healthy": false
+  },
+  "tomato__leaf_mold": {
+   "crop": "tomato",
+   "disease": "leaf_mold",
+   "display_name": "Leaf mold",
+   "agent": "Passalora fulva",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "tomato__mosaic": {
+   "crop": "tomato",
+   "disease": "mosaic",
+   "display_name": "Tomato mosaic",
+   "agent": "Tomato mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "tomato__septoria_leaf_spot": {
+   "crop": "tomato",
+   "disease": "septoria_leaf_spot",
+   "display_name": "Septoria leaf spot",
+   "agent": "Septoria lycopersici",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "tomato__spider_mites": {
+   "crop": "tomato",
+   "disease": "spider_mites",
+   "display_name": "Two-spotted spider mite damage",
+   "agent": "Tetranychus urticae",
+   "agent_type": "mite",
+   "healthy": false
+  },
+  "tomato__target_spot": {
+   "crop": "tomato",
+   "disease": "target_spot",
+   "display_name": "Target spot",
+   "agent": "Corynespora cassiicola",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "tomato__yellow_leaf_curl": {
+   "crop": "tomato",
+   "disease": "yellow_leaf_curl",
+   "display_name": "Tomato yellow leaf curl",
+   "agent": "Tomato yellow leaf curl virus",
+   "agent_type": "virus",
+   "healthy": false
+  },
+  "wheat__head_scab": {
+   "crop": "wheat",
+   "disease": "head_scab",
+   "display_name": "Fusarium head blight (scab)",
+   "agent": "Fusarium graminearum",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "wheat__leaf_rust": {
+   "crop": "wheat",
+   "disease": "leaf_rust",
+   "display_name": "Leaf rust",
+   "agent": "Puccinia triticina",
+   "agent_type": "fungus",
+   "healthy": false
+  },
+  "zucchini__yellow_mosaic": {
+   "crop": "zucchini",
+   "disease": "yellow_mosaic",
+   "display_name": "Zucchini yellow mosaic",
+   "agent": "Zucchini yellow mosaic virus",
+   "agent_type": "virus",
+   "healthy": false
+  }
+ },
+ "aliases": {
+  "plantvillage": {
+   "Pepper__bell___Bacterial_spot": "bell_pepper__bacterial_spot",
+   "Pepper__bell___healthy": "bell_pepper__healthy",
+   "Potato___Early_blight": "potato__early_blight",
+   "Potato___Late_blight": "potato__late_blight",
+   "Potato___healthy": "potato__healthy",
+   "Tomato_Bacterial_spot": "tomato__bacterial_spot",
+   "Tomato_Early_blight": "tomato__early_blight",
+   "Tomato_Late_blight": "tomato__late_blight",
+   "Tomato_Leaf_Mold": "tomato__leaf_mold",
+   "Tomato_Septoria_leaf_spot": "tomato__septoria_leaf_spot",
+   "Tomato_Spider_mites_Two_spotted_spider_mite": "tomato__spider_mites",
+   "Tomato__Target_Spot": "tomato__target_spot",
+   "Tomato__Tomato_YellowLeaf__Curl_Virus": "tomato__yellow_leaf_curl",
+   "Tomato__Tomato_mosaic_virus": "tomato__mosaic",
+   "Tomato_healthy": "tomato__healthy"
+  },
+  "plantdoc": {
+   "Apple Scab Leaf": "apple__scab",
+   "Apple leaf": "apple__healthy",
+   "Apple rust leaf": "apple__cedar_rust",
+   "Bell_pepper leaf spot": "bell_pepper__bacterial_spot",
+   "Bell_pepper leaf": "bell_pepper__healthy",
+   "Blueberry leaf": "blueberry__healthy",
+   "Cherry leaf": "cherry__healthy",
+   "Corn Gray leaf spot": "corn__gray_leaf_spot",
+   "Corn leaf blight": "corn__northern_leaf_blight",
+   "Corn rust leaf": "corn__common_rust",
+   "Peach leaf": "peach__healthy",
+   "Potato leaf early blight": "potato__early_blight",
+   "Potato leaf late blight": "potato__late_blight",
+   "Potato leaf": "potato__healthy",
+   "Raspberry leaf": "raspberry__healthy",
+   "Soyabean leaf": "soybean__healthy",
+   "Soybean leaf": "soybean__healthy",
+   "Squash Powdery mildew leaf": "squash__powdery_mildew",
+   "Strawberry leaf": "strawberry__healthy",
+   "Tomato Early blight leaf": "tomato__early_blight",
+   "Tomato Septoria leaf spot": "tomato__septoria_leaf_spot",
+   "Tomato leaf bacterial spot": "tomato__bacterial_spot",
+   "Tomato leaf late blight": "tomato__late_blight",
+   "Tomato leaf mosaic virus": "tomato__mosaic",
+   "Tomato leaf yellow virus": "tomato__yellow_leaf_curl",
+   "Tomato leaf": "tomato__healthy",
+   "Tomato mold leaf": "tomato__leaf_mold",
+   "Tomato two spotted spider mites leaf": "tomato__spider_mites",
+   "grape leaf black rot": "grape__black_rot",
+   "grape leaf": "grape__healthy"
+  },
+  "plantseg": {
+   "apple black rot": "apple__black_rot",
+   "apple mosaic virus": "apple__mosaic",
+   "apple rust": "apple__cedar_rust",
+   "apple scab": "apple__scab",
+   "banana panama disease": "banana__panama_disease",
+   "basil downy mildew": "basil__downy_mildew",
+   "bean halo blight": "bean__halo_blight",
+   "bean mosaic virus": "bean__mosaic",
+   "bean rust": "bean__rust",
+   "blueberry mummy berry": "blueberry__mummy_berry",
+   "blueberry rust": "blueberry__rust",
+   "broccoli alternaria leaf spot": "broccoli__alternaria_leaf_spot",
+   "broccoli downy mildew": "broccoli__downy_mildew",
+   "cabbage alternaria leaf spot": "cabbage__alternaria_leaf_spot",
+   "carrot cavity spot": "carrot__cavity_spot",
+   "cauliflower alternaria leaf spot": "cauliflower__alternaria_leaf_spot",
+   "celery anthracnose": "celery__anthracnose",
+   "celery early blight": "celery__early_blight",
+   "cherry leaf spot": "cherry__leaf_spot",
+   "cherry powdery mildew": "cherry__powdery_mildew",
+   "citrus canker": "citrus__canker",
+   "citrus greening disease": "citrus__greening",
+   "coffee leaf rust": "coffee__leaf_rust",
+   "corn gray leaf spot": "corn__gray_leaf_spot",
+   "corn northern leaf blight": "corn__northern_leaf_blight",
+   "corn rust": "corn__common_rust",
+   "corn smut": "corn__smut",
+   "cucumber angular leaf spot": "cucumber__angular_leaf_spot",
+   "cucumber bacterial wilt": "cucumber__bacterial_wilt",
+   "cucumber powdery mildew": "cucumber__powdery_mildew",
+   "eggplant cercospora leaf spot": "eggplant__cercospora_leaf_spot",
+   "eggplant phomopsis": "eggplant__phomopsis_blight",
+   "garlic leaf blight": "garlic__leaf_blight",
+   "garlic rust": "garlic__rust",
+   "ginger leaf spot": "ginger__leaf_spot",
+   "ginger sheath blight": "ginger__sheath_blight",
+   "grape black rot": "grape__black_rot",
+   "grape downy mildew": "grape__downy_mildew",
+   "grape leaf spot": "grape__leaf_spot",
+   "grapevine leafroll disease": "grape__leafroll",
+   "lettuce downy mildew": "lettuce__downy_mildew",
+   "lettuce mosaic virus": "lettuce__mosaic",
+   "maple tar spot": "maple__tar_spot",
+   "peach leaf curl": "peach__leaf_curl",
+   "plum pocket disease": "plum__pocket_disease",
+   "potato early blight": "potato__early_blight",
+   "potato late blight": "potato__late_blight",
+   "rice blast": "rice__blast",
+   "rice sheath blight": "rice__sheath_blight",
+   "squash powdery mildew": "squash__powdery_mildew",
+   "strawberry anthracnose": "strawberry__anthracnose",
+   "strawberry leaf scorch": "strawberry__leaf_scorch",
+   "tobacco mosaic virus": "tobacco__mosaic",
+   "tomato bacterial leaf spot": "tomato__bacterial_spot",
+   "tomato early blight": "tomato__early_blight",
+   "tomato late blight": "tomato__late_blight",
+   "tomato leaf mold": "tomato__leaf_mold",
+   "tomato mosaic virus": "tomato__mosaic",
+   "tomato septoria leaf spot": "tomato__septoria_leaf_spot",
+   "tomato yellow leaf curl virus": "tomato__yellow_leaf_curl",
+   "wheat head scab": "wheat__head_scab",
+   "wheat leaf rust": "wheat__leaf_rust",
+   "zucchini yellow mosaic": "zucchini__yellow_mosaic",
+   "zucchini yellow mosaic virus": "zucchini__yellow_mosaic"
+  }
+ },
+ "notes": [
+  "PlantDoc 'Soyabean leaf' and 'Soybean leaf' are a spelling variant of one class and are merged.",
+  "PlantSeg 'zucchini yellow mosaic' and 'zucchini yellow mosaic virus' describe the same disease and are merged.",
+  "PlantDoc plain '<crop> leaf' classes are the dataset's healthy classes.",
+  "Same-named diseases on different crops (e.g. tomato vs potato early blight) keep separate canonical ids.",
+  "PlantDoc/PlantSeg 'corn rust' does not separate common from southern rust; it is mapped to common rust and may contain both."
+ ]
+}

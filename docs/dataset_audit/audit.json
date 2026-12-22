@@ -1,0 +1,394 @@
+{
+  "datasets": {
+    "plantdoc": {
+      "format": "yolo",
+      "images": 2569,
+      "raw_class_count": 30,
+      "unused_raw_classes": [],
+      "unmapped_classes": [],
+      "canonical_class_count": 29,
+      "splits": {
+        "train": 2009,
+        "val": 314,
+        "test": 246
+      },
+      "resolutions_top": [
+        {
+          "size": "1600x1200",
+          "images": 66
+        },
+        {
+          "size": "1024x768",
+          "images": 57
+        },
+        {
+          "size": "800x600",
+          "images": 57
+        },
+        {
+          "size": "640x480",
+          "images": 29
+        },
+        {
+          "size": "1200x1600",
+          "images": 25
+        }
+      ],
+      "width_range": [
+        115,
+        6000
+      ],
+      "height_range": [
+        69,
+        6000
+      ],
+      "images_per_canonical_class": {
+        "corn__northern_leaf_blight": 190,
+        "tomato__septoria_leaf_spot": 148,
+        "squash__powdery_mildew": 132,
+        "raspberry__healthy": 119,
+        "corn__common_rust": 116,
+        "potato__early_blight": 114,
+        "blueberry__healthy": 114,
+        "tomato__bacterial_spot": 113,
+        "peach__healthy": 111,
+        "tomato__late_blight": 110,
+        "potato__late_blight": 104,
+        "strawberry__healthy": 96,
+        "apple__scab": 93,
+        "tomato__leaf_mold": 92,
+        "apple__healthy": 91,
+        "apple__cedar_rust": 88,
+        "tomato__early_blight": 88,
+        "tomato__yellow_leaf_curl": 74,
+        "tomato__healthy": 73,
+        "bell_pepper__bacterial_spot": 71,
+        "grape__healthy": 69,
+        "soybean__healthy": 66,
+        "corn__gray_leaf_spot": 65,
+        "grape__black_rot": 64,
+        "bell_pepper__healthy": 61,
+        "cherry__healthy": 57,
+        "tomato__mosaic": 55,
+        "potato__healthy": 3,
+        "tomato__spider_mites": 2
+      },
+      "annotations_per_raw_class": {
+        "Blueberry leaf": 838,
+        "Tomato leaf yellow virus": 801,
+        "Peach leaf": 614,
+        "Raspberry leaf": 556,
+        "Strawberry leaf": 492,
+        "Tomato Septoria leaf spot": 426,
+        "Tomato leaf": 400,
+        "Corn leaf blight": 368,
+        "Bell_pepper leaf": 323,
+        "Potato leaf early blight": 318,
+        "Tomato mold leaf": 295,
+        "Tomato leaf bacterial spot": 280,
+        "Soyabean leaf": 266,
+        "Bell_pepper leaf spot": 263,
+        "Tomato leaf mosaic virus": 261,
+        "Squash Powdery mildew leaf": 256,
+        "Apple leaf": 247,
+        "Potato leaf late blight": 245,
+        "Cherry leaf": 239,
+        "grape leaf": 220,
+        "Tomato leaf late blight": 218,
+        "Tomato Early blight leaf": 212,
+        "Apple rust leaf": 178,
+        "Apple Scab Leaf": 171,
+        "grape leaf black rot": 133,
+        "Corn rust leaf": 127,
+        "Corn Gray leaf spot": 76,
+        "Soybean leaf": 15,
+        "Potato leaf": 11,
+        "Tomato two spotted spider mites leaf": 2
+      },
+      "imbalance_ratio": 95.0,
+      "total_boxes": 8851,
+      "issues": {
+        "empty_annotation": 11,
+        "box_under_4px": 1
+      },
+      "multi_class_images": 19,
+      "exact_duplicate_images": 0,
+      "near_duplicate_pairs": 53,
+      "images_in_near_duplicate_groups": 103,
+      "cross_split_near_duplicate_pairs": 14,
+      "near_duplicates_with_conflicting_labels": 21,
+      "largest_duplicate_group": 3,
+      "box_sizes_coco_convention_native_px": {
+        "small_lt32": 109,
+        "medium": 1358,
+        "large_ge96": 7384
+      }
+    },
+    "plantseg": {
+      "format": "png_mask",
+      "images": 5141,
+      "raw_class_count": 64,
+      "unused_raw_classes": [],
+      "unmapped_classes": [],
+      "canonical_class_count": 63,
+      "splits": {
+        "train": 3552,
+        "val": 1069,
+        "test": 520
+      },
+      "resolutions_top": [
+        {
+          "size": "600x380",
+          "images": 96
+        },
+        {
+          "size": "640x480",
+          "images": 83
+        },
+        {
+          "size": "1200x1600",
+          "images": 55
+        },
+        {
+          "size": "600x400",
+          "images": 47
+        },
+        {
+          "size": "640x853",
+          "images": 40
+        }
+      ],
+      "width_range": [
+        65,
+        6692
+      ],
+      "height_range": [
+        52,
+        5408
+      ],
+      "images_per_canonical_class": {
+        "citrus__canker": 339,
+        "grape__downy_mildew": 242,
+        "apple__scab": 220,
+        "corn__smut": 177,
+        "cucumber__angular_leaf_spot": 166,
+        "peach__leaf_curl": 161,
+        "squash__powdery_mildew": 160,
+        "tomato__early_blight": 159,
+        "corn__common_rust": 148,
+        "cucumber__powdery_mildew": 148,
+        "tomato__late_blight": 144,
+        "coffee__leaf_rust": 139,
+        "tomato__leaf_mold": 133,
+        "citrus__greening": 115,
+        "tomato__septoria_leaf_spot": 113,
+        "apple__cedar_rust": 111,
+        "corn__northern_leaf_blight": 109,
+        "grape__black_rot": 107,
+        "potato__late_blight": 99,
+        "cherry__leaf_spot": 93,
+        "garlic__rust": 93,
+        "cucumber__bacterial_wilt": 92,
+        "tomato__bacterial_spot": 92,
+        "corn__gray_leaf_spot": 88,
+        "grape__leaf_spot": 79,
+        "tomato__yellow_leaf_curl": 79,
+        "zucchini__yellow_mosaic": 79,
+        "garlic__leaf_blight": 77,
+        "rice__blast": 76,
+        "lettuce__downy_mildew": 72,
+        "apple__mosaic": 66,
+        "rice__sheath_blight": 65,
+        "apple__black_rot": 64,
+        "carrot__cavity_spot": 64,
+        "grape__leafroll": 62,
+        "potato__early_blight": 59,
+        "basil__downy_mildew": 56,
+        "banana__panama_disease": 54,
+        "ginger__sheath_blight": 54,
+        "tomato__mosaic": 52,
+        "eggplant__cercospora_leaf_spot": 51,
+        "strawberry__anthracnose": 51,
+        "bean__halo_blight": 49,
+        "cabbage__alternaria_leaf_spot": 49,
+        "plum__pocket_disease": 49,
+        "bean__mosaic": 43,
+        "cauliflower__alternaria_leaf_spot": 40,
+        "blueberry__rust": 38,
+        "tobacco__mosaic": 36,
+        "lettuce__mosaic": 33,
+        "strawberry__leaf_scorch": 33,
+        "celery__early_blight": 31,
+        "cherry__powdery_mildew": 28,
+        "maple__tar_spot": 26,
+        "celery__anthracnose": 25,
+        "broccoli__downy_mildew": 22,
+        "ginger__leaf_spot": 22,
+        "broccoli__alternaria_leaf_spot": 7,
+        "eggplant__phomopsis_blight": 2,
+        "bean__rust": 1,
+        "blueberry__mummy_berry": 1,
+        "wheat__head_scab": 1,
+        "wheat__leaf_rust": 1
+      },
+      "annotations_per_raw_class": {
+        "citrus canker": 339,
+        "grape downy mildew": 242,
+        "apple scab": 220,
+        "corn smut": 177,
+        "cucumber angular leaf spot": 166,
+        "peach leaf curl": 161,
+        "squash powdery mildew": 160,
+        "tomato early blight": 159,
+        "corn rust": 148,
+        "cucumber powdery mildew": 148,
+        "tomato late blight": 144,
+        "coffee leaf rust": 139,
+        "tomato leaf mold": 133,
+        "citrus greening disease": 115,
+        "tomato septoria leaf spot": 113,
+        "apple rust": 111,
+        "corn northern leaf blight": 109,
+        "grape black rot": 107,
+        "potato late blight": 99,
+        "cherry leaf spot": 93,
+        "garlic rust": 93,
+        "cucumber bacterial wilt": 92,
+        "tomato bacterial leaf spot": 92,
+        "corn gray leaf spot": 88,
+        "grape leaf spot": 79,
+        "tomato yellow leaf curl virus": 79,
+        "garlic leaf blight": 77,
+        "rice blast": 76,
+        "zucchini yellow mosaic virus": 76,
+        "lettuce downy mildew": 72,
+        "apple mosaic virus": 66,
+        "rice sheath blight": 65,
+        "apple black rot": 64,
+        "carrot cavity spot": 64,
+        "grapevine leafroll disease": 62,
+        "potato early blight": 59,
+        "basil downy mildew": 56,
+        "banana panama disease": 54,
+        "ginger sheath blight": 54,
+        "tomato mosaic virus": 52,
+        "eggplant cercospora leaf spot": 51,
+        "strawberry anthracnose": 51,
+        "bean halo blight": 49,
+        "cabbage alternaria leaf spot": 49,
+        "plum pocket disease": 49,
+        "bean mosaic virus": 43,
+        "cauliflower alternaria leaf spot": 40,
+        "blueberry rust": 38,
+        "tobacco mosaic virus": 36,
+        "lettuce mosaic virus": 33,
+        "strawberry leaf scorch": 33,
+        "celery early blight": 31,
+        "cherry powdery mildew": 28,
+        "maple tar spot": 26,
+        "celery anthracnose": 25,
+        "broccoli downy mildew": 22,
+        "ginger leaf spot": 22,
+        "broccoli alternaria leaf spot": 7,
+        "zucchini yellow mosaic": 3,
+        "eggplant phomopsis": 2,
+        "bean rust": 1,
+        "blueberry mummy berry": 1,
+        "wheat head scab": 1,
+        "wheat leaf rust": 1
+      },
+      "imbalance_ratio": 339.0,
+      "total_boxes": 0,
+      "issues": {
+        "mask_size_mismatch": 12,
+        "mask_empty": 1
+      },
+      "multi_class_images": 5,
+      "exact_duplicate_images": 0,
+      "near_duplicate_pairs": 67,
+      "images_in_near_duplicate_groups": 125,
+      "cross_split_near_duplicate_pairs": 35,
+      "near_duplicates_with_conflicting_labels": 22,
+      "largest_duplicate_group": 3,
+      "lesion_pixel_fraction": {
+        "median": 0.1248,
+        "p05": 0.0122,
+        "p95": 0.6529
+      }
+    },
+    "plantvillage": {
+      "format": "classification_folders",
+      "images": 20638,
+      "raw_class_count": 15,
+      "unused_raw_classes": [],
+      "unmapped_classes": [],
+      "canonical_class_count": 15,
+      "splits": {
+        "none": 20638
+      },
+      "resolutions_top": [
+        {
+          "size": "256x256",
+          "images": 20638
+        }
+      ],
+      "width_range": [
+        256,
+        256
+      ],
+      "height_range": [
+        256,
+        256
+      ],
+      "images_per_canonical_class": {
+        "tomato__yellow_leaf_curl": 3208,
+        "tomato__bacterial_spot": 2127,
+        "tomato__late_blight": 1909,
+        "tomato__septoria_leaf_spot": 1771,
+        "tomato__spider_mites": 1676,
+        "tomato__healthy": 1591,
+        "bell_pepper__healthy": 1478,
+        "tomato__target_spot": 1404,
+        "potato__early_blight": 1000,
+        "potato__late_blight": 1000,
+        "tomato__early_blight": 1000,
+        "bell_pepper__bacterial_spot": 997,
+        "tomato__leaf_mold": 952,
+        "tomato__mosaic": 373,
+        "potato__healthy": 152
+      },
+      "annotations_per_raw_class": {
+        "Tomato__Tomato_YellowLeaf__Curl_Virus": 3208,
+        "Tomato_Bacterial_spot": 2127,
+        "Tomato_Late_blight": 1909,
+        "Tomato_Septoria_leaf_spot": 1771,
+        "Tomato_Spider_mites_Two_spotted_spider_mite": 1676,
+        "Tomato_healthy": 1591,
+        "Pepper__bell___healthy": 1478,
+        "Tomato__Target_Spot": 1404,
+        "Potato___Early_blight": 1000,
+        "Potato___Late_blight": 1000,
+        "Tomato_Early_blight": 1000,
+        "Pepper__bell___Bacterial_spot": 997,
+        "Tomato_Leaf_Mold": 952,
+        "Tomato__Tomato_mosaic_virus": 373,
+        "Potato___healthy": 152
+      },
+      "imbalance_ratio": 21.1,
+      "total_boxes": 0,
+      "issues": {},
+      "multi_class_images": 0,
+      "exact_duplicate_images": 14,
+      "near_duplicate_pairs": 28,
+      "images_in_near_duplicate_groups": 56,
+      "cross_split_near_duplicate_pairs": 0,
+      "near_duplicates_with_conflicting_labels": 0,
+      "largest_duplicate_group": 2
+    }
+  },
+  "cross_dataset_near_duplicate_pairs": {
+    "plantdoc|plantseg": 185,
+    "plantseg|plantvillage": 2
+  },
+  "cross_dataset_pairs_touching_a_test_split": 29
+}

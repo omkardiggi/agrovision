@@ -1,0 +1,27 @@
+{
+  "smoke": false,
+  "validation_regions": 872,
+  "test_regions": 362,
+  "conservative_default": {
+    "regions": 362,
+    "detector_accuracy": 0.7099447513812155,
+    "classifier_accuracy": 0.8011049723756906,
+    "agreement_rate": 0.7486187845303868,
+    "accuracy_when_models_agree": 0.8819188191881919,
+    "coverage": 0.7403314917127072,
+    "accuracy_when_settled": 0.8880597014925373,
+    "accuracy_when_settled_despite_disagreement": null,
+    "uncertain_regions": 94
+  },
+  "fitted_rules": {
+    "regions": 362,
+    "detector_accuracy": 0.7099447513812155,
+    "classifier_accuracy": 0.8011049723756906,
+    "agreement_rate": 0.7486187845303868,
+    "accuracy_when_models_agree": 0.8819188191881919,
+    "coverage": 0.7513812154696132,
+    "accuracy_when_settled": 0.8823529411764706,
+    "accuracy_when_settled_despite_disagreement": 0.5,
+    "uncertain_regions": 90
+  }
+}

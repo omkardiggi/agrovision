@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-latin/wdth.css";
+@import "@fontsource-variable/anek-devanagari/wdth.css";
+@import "@fontsource-variable/anek-kannada/wdth.css";
+
+@theme {
+  --font-sans: "Anek Latin Variable", "Anek Devanagari Variable", "Anek Kannada Variable", system-ui, sans-serif;
+
+  --color-ivory: #f6f4ea;
+  --color-paper: #fdfcf7;
+  --color-ink: #1c2621;
+  --color-muted: #55625a;
+  --color-line: #dcdccb;
+  --color-forest: #0f3a2b;
+  --color-forest-deep: #0a271d;
+  --color-emerald: #12805c;
+  --color-emerald-soft: #dcefe3;
+  --color-leaf: #8fd19e;
+  --color-warn: #8f4a06;
+  --color-warn-soft: #fbecd2;
+  --color-danger: #a3172f;
+  --color-danger-soft: #fbe3e4;
+  --color-info-soft: #e4e9f7;
+
+  /* data marks, checked for colour-vision deficiency on --color-paper */
+  --color-data-1: #12805c;
+  --color-data-2: #b45309;
+  --color-data-3: #3b5bdb;
+  --color-data-4: #be185d;
+
+  --radius-field: 5px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-ivory font-sans text-ink antialiased; font-size: 17px; line-height: 1.5; }
+  h1, h2, h3 { text-wrap: balance; font-stretch: 112%; letter-spacing: -0.012em; }
+  :lang(kn), :lang(hi) { line-height: 1.62; }
+  :lang(kn) h1, :lang(kn) h2, :lang(hi) h1, :lang(hi) h2 { letter-spacing: 0; font-stretch: 100%; }
+  :focus-visible { outline: 3px solid var(--color-emerald); outline-offset: 2px; border-radius: 3px; }
+  ::selection { background: var(--color-leaf); color: var(--color-forest-deep); }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+/* vegetation index colours, the same ramp the backend paints */
+@utility ramp { background: linear-gradient(90deg, #8c510a, #d8b365, #f6e8c3, #c7eab4, #5ab46e, #006837); }
+
+.maplibregl-map { font-family: inherit; }
+.maplibregl-ctrl-group button { width: 40px; height: 40px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* a light bar sweeping over a photo that is being analysed, and over the landing hero */
+.scanline { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent 0 44%, #8fd19e59 49%, #eafff0 50%, transparent 50.6%); animation: sweep 2.8s ease-in-out infinite alternate; }
+@keyframes sweep { from { transform: translateY(-48%); } to { transform: translateY(48%); } }
+@media (prefers-reduced-motion: reduce) { .scanline { display: none; } }

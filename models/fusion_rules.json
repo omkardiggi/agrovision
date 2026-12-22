@@ -1,0 +1,36 @@
+{
+  "features": [
+    "intercept",
+    "logit_det_conf",
+    "logit_cls_conf",
+    "agree",
+    "agree_x_logit_det_conf",
+    "agree_x_logit_cls_conf",
+    "cls_prob_of_det_label"
+  ],
+  "detector_correct": [
+    0.12165952972944992,
+    0.8222706297322243,
+    -0.2819518917143382,
+    0.519283111856581,
+    0.04407729180438237,
+    0.5646800735321585,
+    0.8152608355767826
+  ],
+  "classifier_correct": [
+    -1.2556592996687441,
+    -0.4488106488841136,
+    0.474599634915703,
+    1.9168792224175226,
+    1.2453091209289744,
+    -0.079109000773514,
+    0.44914862890322227
+  ],
+  "min_reliability_agree": 0.4,
+  "min_reliability_disagree": 0.8,
+  "target_accuracy": 0.85,
+  "fitted_on_regions": 872,
+  "smoke": false,
+  "detection_version": "1.1.0",
+  "classification_version": "1.1.0"
+}

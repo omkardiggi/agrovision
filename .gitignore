@@ -1,0 +1,55 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# datasets and private images
+/*.zip
+/data/
+/storage/
+agrovision_drive/
+agrovision_work/
+
+# model weights and training output (models/README.md is kept)
+/models/*
+!/models/README.md
+*.pt
+*.pth
+*.onnx
+*.safetensors
+/runs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+
+# node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+/frontend/public/map/
+playwright-report/
+test-results/
+
+# notebooks test run, audit details (the manifest lists every file)
+/notebooks/.smoke/
+/docs/audit_run.log
+/docs/dataset_audit/manifest.jsonl
+.DS_Store
+
+# old model versions
+/models_backup/
+
+# only the cleaned notebooks are shared; the full versions and their scripts stay private
+/notebooks/*
+!/notebooks/0*.ipynb
+
+# private model code, kept on this computer only
+/ml/
